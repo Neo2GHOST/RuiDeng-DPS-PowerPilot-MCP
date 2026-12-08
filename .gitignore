@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.specstory/
+.claude/
+.vscode/
+.env
+# measurement data
+data/
+*.csv
+*.png
