@@ -1,6 +1,10 @@
 # RuiDeng DPS PowerPilot MCP — AI control of RuiDeng / RDTech DPS programmable power supplies
 
-> 📷 *A photo of the instrument will be added here.*
+<p align="center">
+  <img src="docs/images/ruideng-dps5020.jpg" alt="RuiDeng DPS5020 programmable power supply module" width="420">
+</p>
+
+<p align="center"><sub>RuiDeng DPS5020 programmable step-down power supply (0–50 V, 0–20 A): display/control unit and power board. Product image.</sub></p>
 
 **DPS PowerPilot** is a [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that lets an AI
 assistant operate a **RuiDeng (RDTech) DPS5020** programmable step-down DC power supply (0–50 V, 0–20 A) over its
